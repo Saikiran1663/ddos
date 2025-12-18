@@ -1,0 +1,44 @@
+[
+  {
+    "ip": "10.0.0.66",
+    "action": "DROP",
+    "reason": "SYN Flood",
+    "active": false
+  },
+  {
+    "ip": "string",
+    "action": "DROP",
+    "reason": "Manual Block",
+    "active": true
+  },
+  {
+    "ip": "10.0.0.66",
+    "action": "DROP",
+    "reason": "Volumetric Flood: 755 pps",
+    "active": true
+  },
+  {
+    "ip": "10.0.0.68",
+    "action": "DROP",
+    "reason": "Volumetric Flood: 891 pps",
+    "active": true
+  },
+  {
+    "ip": "10.0.0.67",
+    "action": "DROP",
+    "reason": "Volumetric Flood: 998 pps",
+    "active": true
+  },
+  {
+    "ip": "10.0.0.70",
+    "action": "DROP",
+    "reason": "Volumetric Flood: 1127 pps",
+    "active": true
+  },
+  {
+    "ip": "10.0.0.69",
+    "action": "DROP",
+    "reason": "Volumetric Flood: 1185 pps",
+    "active": true
+  }
+]

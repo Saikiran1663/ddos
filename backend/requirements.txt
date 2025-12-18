@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+redis
+scapy  # For offline pcap analysis as permitted
+pydantic
+pydantic-settings
+websockets
+python-multipart
+httpx
+jinja2
+prometheus_client
